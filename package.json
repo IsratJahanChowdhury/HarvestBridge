@@ -1,0 +1,24 @@
+{
+  "name": "harvestbridge",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "engines": {
+    "node": ">=24.0.0",
+    "npm": ">=11.0.0"
+  },
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace @harvestbridge/frontend",
+    "dev:backend": "npm run dev --workspace @harvestbridge/backend",
+    "build": "npm run build --workspace @harvestbridge/frontend && npm run build --workspace @harvestbridge/backend",
+    "typecheck": "npm run typecheck --workspace @harvestbridge/frontend && npm run typecheck --workspace @harvestbridge/backend",
+    "prisma:generate": "npm run prisma:generate --workspace @harvestbridge/backend",
+    "prisma:validate": "npm run prisma:validate --workspace @harvestbridge/backend",
+    "prisma:migrate": "npm run prisma:migrate --workspace @harvestbridge/backend",
+    "prisma:seed": "npm run prisma:seed --workspace @harvestbridge/backend",
+    "test": "npm run test --workspace @harvestbridge/backend"
+  }
+}
